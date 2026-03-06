@@ -1,0 +1,17 @@
+{
+    "name": "ewn/sebbe-poor-detect",
+    "description": "Detect cheap game prices for poor people.",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Ewn\\SebbePoorDetect\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "KuBisGD",
+            "email": "142990773+KuBisGD@users.noreply.github.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
